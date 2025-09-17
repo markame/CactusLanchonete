@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CactusLanchonete.MainPage"
+             Title="">
+
+    <ContentPage.Background>
+        <LinearGradientBrush StartPoint="0,0"
+                     EndPoint="0,1">
+            <GradientStop Color="#A14F19"
+                  Offset="0.0" />
+            <GradientStop Color="#CE8849"
+                  Offset="1.5" />
+        </LinearGradientBrush>
+    </ContentPage.Background>
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="0">
+            <Image
+                Source="logocactus.png"
+                HeightRequest="390"
+                Aspect="AspectFit"
+                />
+            <StackLayout Spacing="20">
+            <Button
+                BackgroundColor="#A14F19"
+                x:Name="CounterBtn"
+                Text="Cadastrar" 
+                FontAttributes="Bold"
+                CornerRadius="20"
+                HeightRequest="80"
+                HorizontalOptions="Fill" />
+            <Button
+                BackgroundColor="#A14F19"
+                Text="Login com Google" 
+                CornerRadius="20"
+                HeightRequest="80"
+                ImageSource="google.png"
+                HorizontalOptions="Fill" />
+            <Button
+                BackgroundColor="#A14F19"
+                Text="Login com Apple" 
+                CornerRadius="20"
+                HeightRequest="80"
+                ImageSource="apple.png"
+                HorizontalOptions="Fill" />
+                <StackLayout Margin="60">
+                    <Label 
+                        TextColor="#A14F19" 
+                        Text="Problemas com seus login?"
+                        FontAttributes="Bold"
+                        TextDecorations="Underline"
+                        HorizontalTextAlignment="Center">
+                        <Label.GestureRecognizers>
+                            <TapGestureRecognizer
+                                NumberOfTapsRequired="1"
+                                Tapped="TapGestureRecognizer_Tapped">
+                            </TapGestureRecognizer>
+                        </Label.GestureRecognizers>
+                    </Label>
+
+                </StackLayout>
+                
+            </StackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
